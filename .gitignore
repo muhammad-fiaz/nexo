@@ -5,3 +5,5 @@
 *.iml
 out
 gen
+config.bat
+node_modules
