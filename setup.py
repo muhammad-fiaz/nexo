@@ -1,5 +1,10 @@
 from setuptools import setup, find_packages
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 VERSION = "0.0.0"
 
 DESCRIPTION = ('Nexo: A versatile Python web framework that combines simplicity with powerful features, '
